@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>青竹</title>
+  <rect width="64" height="64" rx="14" fill="#124638"/>
+  <path d="M26 55 36 10" stroke="#fbf8e3" stroke-width="4"/>
+  <path d="M30 37Q11 34 10 16Q28 21 30 37M32 29Q39 12 55 16Q50 30 32 29M28 46Q42 29 54 38Q44 50 28 46" fill="#a9df8a"/>
+</svg>
